@@ -173,8 +173,8 @@ def run_scraper():
 
 
 def schedule_scraper():
-    schedule.every(1).minutes.do(run_scraper)
-    print("Scheduler started. Scraper will run every 1 minutes.")
+    schedule.every(5).minutes.do(run_scraper)
+    print("Scheduler started. Scraper will run every 5 minutes.")
 
     while True:
         schedule.run_pending()
